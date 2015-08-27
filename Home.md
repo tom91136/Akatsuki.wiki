@@ -6,6 +6,6 @@ Currently, we have [Icepick](https://github.com/frankiesardo/icepick) and possib
 #### Compatibility with other libraries
 
 - [Parceler](https://github.com/johncarl81/parceler) - Confirmed (Plugin Available)
-- [Butterknife](https://github.com/JakeWharton/butterknife/) - Confirmed
-- ParcelablePlease(https://github.com/sockeqwe/ParcelablePlease) - Confirmed
-- [FragmentArgs[(https://github.com/sockeqwe/FragmentArgs) - Unconfirmed
+- [Butterknife](https://github.com/JakeWharton/butterknife) - Confirmed
+- ParcelablePlease](https://github.com/sockeqwe/ParcelablePlease) - Confirmed
+- [FragmentArgs](https://github.com/sockeqwe/FragmentArgs) - Unconfirmed
